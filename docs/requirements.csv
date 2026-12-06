@@ -1,0 +1,32 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Show eight portfolio sections with accurate public content.,high,1
+FR-02,FR,,"Switch essential UI and metadata among kk, ru, en.",high,1
+FR-03,FR,,Switch between light and dark themes.,high,2
+FR-04,FR,,Navigate to internal sections from the main navigation.,high,1
+FR-05,FR,,Provide mobile menu and responsive content.,high,1
+FR-06,FR,,Provide safe HTTPS professional/project links and hide unavailable contacts.,high,1
+FR-07,FR,,"Expose semantic headings, named controls and metadata.",high,2
+FR-08,FR,,Present five selected coursework entries with honest scope.,high,2
+NFR-01,NFR,,"At 375px, no horizontal scrolling; support desktop/mobile.",high,1
+NFR-02,NFR,,"Use keyboard-operable controls, meaningful headings and decorative graphics hidden from assistive technology.",high,1
+NFR-03,NFR,,"Minimize stored data and exclude credentials from public assets.",high,1
+NFR-04,NFR,,Use HTTPS deployment; reject insecure or credential-bearing configured URLs.,high,1
+NFR-05,NFR,,Avoid third-party runtime dependencies; keep source assets small.,medium,2
+NFR-06,NFR,,"Separate HTML, CSS, behavior and public profile; maintain UTF-8 and complete translation keys.",medium,2
+NFR-07,NFR,,Gracefully handle unavailable browser storage; persist settings where permitted.,medium,2
+US-01,US,FR-01,"As a visitor, I want to read the portfolio so that I can understand the student background.",high,1
+AC-01,AC,US-01,"Given I open the page, When I inspect its main content, Then all eight required section markers exist.",high,1
+US-02,US,FR-02,"As a visitor, I want to read in my language so that I can understand the content.",high,1
+AC-02,AC,US-02,"Given the portfolio is open, When I select KK, RU or EN, Then the selected dictionary, html lang, title and button state update.",high,1
+US-03,US,FR-03,"As a visitor, I want to choose a theme so that I can read comfortably.",high,2
+AC-03,AC,US-03,"Given the site is in light mode, When I activate the theme button, Then dark mode appears and a second activation restores light.",high,2
+US-04,US,FR-04,"As a visitor, I want to navigate sections so that I can quickly find information.",high,1
+AC-04,AC,US-04,"Given I see navigation, When I use a section link, Then its target exists in the same document.",high,1
+US-05,US,FR-05,"As a visitor, I want to use a mobile screen so that I can navigate without horizontal scrolling.",high,1
+AC-05,AC,US-05,"Given the viewport is 375 px wide, When I switch language, theme or open the menu, Then the page fits and the menu closes on Escape.",high,1
+US-06,US,FR-06,"As a visitor, I want to find professional links so that I can safely inspect work.",high,1
+AC-06,AC,US-06,"Given public links are configured, When the contact section renders, Then active links use HTTPS and absent links remain hidden.",high,1
+US-07,US,FR-07,"As a visitor, I want to use accessible content so that I can understand controls and page structure.",high,2
+AC-07,AC,US-07,"Given the document loads, When I inspect headings, controls and metadata, Then one H1, named buttons and UTF-8 viewport metadata are present.",high,2
+US-08,US,FR-08,"As a visitor, I want to inspect selected work so that I can distinguish practice from completed projects.",high,2
+AC-08,AC,US-08,"Given I open the projects section, When I read the five entries, Then five project articles exist and the ML entry is labeled as a proposal.",high,2

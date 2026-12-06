@@ -1,0 +1,22 @@
+@startuml
+component "index.html
+Semantic UI" as HTML
+component "styles.css
+Responsive themes" as CSS
+component "app.js
+UI state / i18n / link validation" as JS
+component "profile.js
+Public profile" as Profile
+database "Browser localStorage
+Language / theme" as Store
+cloud "InfinityFree HTTPS
+Static files" as Hosting
+HTML --> CSS
+HTML --> JS
+JS --> Profile
+JS <--> Store
+Hosting --> HTML
+Hosting --> CSS
+Hosting --> JS
+Hosting --> Profile
+@enduml

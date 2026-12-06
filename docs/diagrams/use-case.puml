@@ -1,0 +1,18 @@
+@startuml
+left to right direction
+actor Visitor
+rectangle Portfolio {
+ usecase "Read academic content" as Read
+ usecase "Browse selected projects" as Projects
+ usecase "Switch language" as Language
+ usecase "Switch theme" as Theme
+ usecase "Navigate sections" as Navigation
+ usecase "Open professional links" as Links
+}
+Visitor --> Read
+Visitor --> Projects
+Visitor --> Language
+Visitor --> Theme
+Visitor --> Navigation
+Visitor --> Links
+@enduml
