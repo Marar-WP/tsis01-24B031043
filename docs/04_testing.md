@@ -14,6 +14,7 @@ Environment: Chromium / Playwright. The release source was rendered as a self-co
 | Check | Status |
 |---|---|
 | Local Chromium suite | 16/16 PASS |
+| Supplemental fresh-context checks | 4/4 PASS — T-18 to T-21 |
 | Independent manual user test | Pending |
 | Hosted desktop home page | PASS — rendered in browser, T-17 |
 | Detailed hosted HTTPS and resource checks | Pending |
@@ -21,3 +22,6 @@ Environment: Chromium / Playwright. The release source was rendered as a self-co
 | Additional browser and assistive technology checks | Not included in local suite |
 
 The manual-test template is included in docs/evidence/. Record observed results and corrections in tests.csv.
+
+## Supplemental fresh-context verification
+The actual release HTML, CSS and JavaScript were rendered in isolated Chromium contexts at 1440 px and 375 px. Both loaded with English and the light theme without horizontal overflow. Selecting Projects through the mobile menu closed the menu and displayed the target section. No JavaScript page errors occurred. These four local automated checks are recorded in tests.csv and docs/evidence/clean-session-checks.json.

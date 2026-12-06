@@ -1,0 +1,39 @@
+{
+  "method": "Automated Chromium set_content from actual release HTML, CSS and JavaScript in fresh isolated contexts. No network navigation.",
+  "scope": "Local rendering only; not independent human testing, deployed-site testing or reload persistence testing.",
+  "browser_version": "144.0.7559.96",
+  "checks": [
+    {
+      "test_id": "T-18",
+      "actual": {
+        "language": "en",
+        "theme": "light",
+        "overflow": false
+      },
+      "result": "PASS"
+    },
+    {
+      "test_id": "T-19",
+      "actual": {
+        "language": "en",
+        "theme": "light",
+        "overflow": false
+      },
+      "result": "PASS"
+    },
+    {
+      "test_id": "T-20",
+      "actual": {
+        "menu_expanded": "false",
+        "project_visible": true,
+        "overflow": false
+      },
+      "result": "PASS"
+    },
+    {
+      "test_id": "T-21",
+      "actual": [],
+      "result": "PASS"
+    }
+  ]
+}

@@ -16,3 +16,7 @@ T-14,AC-08,projects,Count entries and inspect ML label,Five entries; ML proposal
 T-15,AC-06,error handling,Call safeHttps with insecure and credential URL,Rejected,invalid URLs rejected,PASS,2026-12-06,docs/evidence/final-browser-checks.json,
 T-16,AC-07,runtime,Observe pageerror during suite,No errors,[],PASS,2026-12-06,docs/evidence/final-browser-checks.json,
 T-17,AC-01,hosted desktop,Open published home page,Home page renders with intended layout,Desktop home page visibly rendered,PASS,2026-12-06,docs/evidence/hosted-home.png,
+T-18,AC-05,responsive,Render desktop in a new Chromium context at 1440 px,"English, light theme, no overflow","{""language"": ""en"", ""theme"": ""light"", ""overflow"": false}",PASS,2026-12-06,docs/evidence/clean-session-checks.json,
+T-19,AC-05,responsive,Render mobile in a new Chromium context at 375 px,"English, light theme, no overflow","{""language"": ""en"", ""theme"": ""light"", ""overflow"": false}",PASS,2026-12-06,docs/evidence/clean-session-checks.json,
+T-20,AC-04,navigation,Open mobile menu and choose Projects,"Menu closes, Projects visible, no overflow","{""menu_expanded"": ""false"", ""project_visible"": true, ""overflow"": false}",PASS,2026-12-06,docs/evidence/clean-session-checks.json,
+T-21,AC-07,runtime,Observe page errors during supplemental checks,No JavaScript page errors,[],PASS,2026-12-06,docs/evidence/clean-session-checks.json,
