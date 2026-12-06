@@ -1,0 +1,422 @@
+[
+  {
+    "check": "Default light",
+    "pass": true
+  },
+  {
+    "check": "Switch dark",
+    "pass": true
+  },
+  {
+    "check": "Switch back to light",
+    "pass": true
+  },
+  {
+    "check": "light/kk language and theme",
+    "pass": true
+  },
+  {
+    "check": "light/kk translated theme label",
+    "pass": true
+  },
+  {
+    "check": "light/kk/320 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/kk/320 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/kk/375 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/kk/375 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/kk/768 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/kk/768 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/kk/850 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/kk/850 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/kk/851 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/kk/851 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/kk/1024 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/kk/1024 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/kk/1440 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/kk/1440 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/ru language and theme",
+    "pass": true
+  },
+  {
+    "check": "light/ru translated theme label",
+    "pass": true
+  },
+  {
+    "check": "light/ru/320 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/ru/320 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/ru/375 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/ru/375 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/ru/768 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/ru/768 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/ru/850 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/ru/850 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/ru/851 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/ru/851 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/ru/1024 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/ru/1024 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/ru/1440 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/ru/1440 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/en language and theme",
+    "pass": true
+  },
+  {
+    "check": "light/en translated theme label",
+    "pass": true
+  },
+  {
+    "check": "light/en/320 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/en/320 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/en/375 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/en/375 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/en/768 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/en/768 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/en/850 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/en/850 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/en/851 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/en/851 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/en/1024 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/en/1024 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "light/en/1440 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "light/en/1440 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/kk language and theme",
+    "pass": true
+  },
+  {
+    "check": "dark/kk translated theme label",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/320 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/320 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/375 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/375 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/768 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/768 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/850 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/850 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/851 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/851 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/1024 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/1024 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/1440 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/kk/1440 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/ru language and theme",
+    "pass": true
+  },
+  {
+    "check": "dark/ru translated theme label",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/320 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/320 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/375 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/375 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/768 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/768 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/850 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/850 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/851 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/851 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/1024 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/1024 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/1440 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/ru/1440 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/en language and theme",
+    "pass": true
+  },
+  {
+    "check": "dark/en translated theme label",
+    "pass": true
+  },
+  {
+    "check": "dark/en/320 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/en/320 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/en/375 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/en/375 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/en/768 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/en/768 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/en/850 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/en/850 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/en/851 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/en/851 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/en/1024 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/en/1024 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "dark/en/1440 no horizontal overflow",
+    "pass": true
+  },
+  {
+    "check": "dark/en/1440 theme button visible",
+    "pass": true
+  },
+  {
+    "check": "Eight required sections",
+    "pass": true
+  },
+  {
+    "check": "Four project cards",
+    "pass": true
+  },
+  {
+    "check": "Eight skills",
+    "pass": true
+  },
+  {
+    "check": "Mobile menu opens",
+    "pass": true
+  },
+  {
+    "check": "Mobile menu closes",
+    "pass": true
+  },
+  {
+    "check": "No JS errors",
+    "pass": true
+  }
+]

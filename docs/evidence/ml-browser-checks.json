@@ -1,0 +1,240 @@
+{
+  "method": "Chromium, standalone HTML document injection",
+  "results": [
+    {
+      "width": 375,
+      "language": "en",
+      "theme": "light",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "theme": "dark",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 375,
+      "language": "ru",
+      "theme": "light",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 375,
+      "language": "ru",
+      "theme": "dark",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 375,
+      "language": "kk",
+      "theme": "light",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 375,
+      "language": "kk",
+      "theme": "dark",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 768,
+      "language": "en",
+      "theme": "light",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 768,
+      "language": "en",
+      "theme": "dark",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 768,
+      "language": "ru",
+      "theme": "light",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 768,
+      "language": "ru",
+      "theme": "dark",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 768,
+      "language": "kk",
+      "theme": "light",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 768,
+      "language": "kk",
+      "theme": "dark",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "theme": "light",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "theme": "dark",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 1440,
+      "language": "ru",
+      "theme": "light",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 1440,
+      "language": "ru",
+      "theme": "dark",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 1440,
+      "language": "kk",
+      "theme": "light",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    },
+    {
+      "width": 1440,
+      "language": "kk",
+      "theme": "dark",
+      "checks": {
+        "lang": true,
+        "theme": true,
+        "projects": true,
+        "sections": true,
+        "no_overflow": true,
+        "ml_title": true
+      }
+    }
+  ],
+  "page_errors": []
+}

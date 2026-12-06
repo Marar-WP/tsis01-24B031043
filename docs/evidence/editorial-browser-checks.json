@@ -1,0 +1,650 @@
+[
+  {
+    "viewport": 1440,
+    "theme": "light",
+    "language": "en",
+    "passed": true,
+    "data": {
+      "width": 1440,
+      "lang": "en",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 1440,
+    "theme": "light",
+    "language": "ru",
+    "passed": true,
+    "data": {
+      "width": 1440,
+      "lang": "ru",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 1440,
+    "theme": "light",
+    "language": "kk",
+    "passed": true,
+    "data": {
+      "width": 1440,
+      "lang": "kk",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 1440,
+    "theme": "dark",
+    "language": "en",
+    "passed": true,
+    "data": {
+      "width": 1440,
+      "lang": "en",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 1440,
+    "theme": "dark",
+    "language": "ru",
+    "passed": true,
+    "data": {
+      "width": 1440,
+      "lang": "ru",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 1440,
+    "theme": "dark",
+    "language": "kk",
+    "passed": true,
+    "data": {
+      "width": 1440,
+      "lang": "kk",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 768,
+    "theme": "light",
+    "language": "en",
+    "passed": true,
+    "data": {
+      "width": 768,
+      "lang": "en",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 768,
+    "theme": "light",
+    "language": "ru",
+    "passed": true,
+    "data": {
+      "width": 768,
+      "lang": "ru",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 768,
+    "theme": "light",
+    "language": "kk",
+    "passed": true,
+    "data": {
+      "width": 768,
+      "lang": "kk",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 768,
+    "theme": "dark",
+    "language": "en",
+    "passed": true,
+    "data": {
+      "width": 768,
+      "lang": "en",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 768,
+    "theme": "dark",
+    "language": "ru",
+    "passed": true,
+    "data": {
+      "width": 768,
+      "lang": "ru",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 768,
+    "theme": "dark",
+    "language": "kk",
+    "passed": true,
+    "data": {
+      "width": 768,
+      "lang": "kk",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 375,
+    "theme": "light",
+    "language": "en",
+    "passed": true,
+    "data": {
+      "width": 375,
+      "lang": "en",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 375,
+    "theme": "light",
+    "language": "ru",
+    "passed": true,
+    "data": {
+      "width": 375,
+      "lang": "ru",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 375,
+    "theme": "light",
+    "language": "kk",
+    "passed": true,
+    "data": {
+      "width": 375,
+      "lang": "kk",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 375,
+    "theme": "dark",
+    "language": "en",
+    "passed": true,
+    "data": {
+      "width": 375,
+      "lang": "en",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 375,
+    "theme": "dark",
+    "language": "ru",
+    "passed": true,
+    "data": {
+      "width": 375,
+      "lang": "ru",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 375,
+    "theme": "dark",
+    "language": "kk",
+    "passed": true,
+    "data": {
+      "width": 375,
+      "lang": "kk",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 320,
+    "theme": "light",
+    "language": "en",
+    "passed": true,
+    "data": {
+      "width": 320,
+      "lang": "en",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 320,
+    "theme": "light",
+    "language": "ru",
+    "passed": true,
+    "data": {
+      "width": 320,
+      "lang": "ru",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 320,
+    "theme": "light",
+    "language": "kk",
+    "passed": true,
+    "data": {
+      "width": 320,
+      "lang": "kk",
+      "theme": "light",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 320,
+    "theme": "dark",
+    "language": "en",
+    "passed": true,
+    "data": {
+      "width": 320,
+      "lang": "en",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 320,
+    "theme": "dark",
+    "language": "ru",
+    "passed": true,
+    "data": {
+      "width": 320,
+      "lang": "ru",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  },
+  {
+    "viewport": 320,
+    "theme": "dark",
+    "language": "kk",
+    "passed": true,
+    "data": {
+      "width": 320,
+      "lang": "kk",
+      "theme": "dark",
+      "sections": [
+        "intro",
+        "projects",
+        "education",
+        "subjects",
+        "activities",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "projects": 5,
+      "skills": 8,
+      "missing": 0,
+      "github": "https://github.com/Marar-WP",
+      "gitlab": "https://gitlab.com/irgalievmaratii88-ai/labs"
+    },
+    "errors": []
+  }
+]

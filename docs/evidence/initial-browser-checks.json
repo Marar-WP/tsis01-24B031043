@@ -1,0 +1,122 @@
+[
+  {
+    "test": "Eight required content sections",
+    "pass": true
+  },
+  {
+    "test": "Desktop layout no overflow",
+    "pass": true
+  },
+  {
+    "test": "Three language controls",
+    "pass": true
+  },
+  {
+    "test": "ru language, title and metadata",
+    "pass": true
+  },
+  {
+    "test": "ru content rendered",
+    "pass": true
+  },
+  {
+    "test": "kk language, title and metadata",
+    "pass": true
+  },
+  {
+    "test": "kk content rendered",
+    "pass": true
+  },
+  {
+    "test": "en language, title and metadata",
+    "pass": true
+  },
+  {
+    "test": "en content rendered",
+    "pass": true
+  },
+  {
+    "test": "Internal anchor targets",
+    "pass": true
+  },
+  {
+    "test": "No image without alt",
+    "pass": true
+  },
+  {
+    "test": "UTF-8 and viewport",
+    "pass": true
+  },
+  {
+    "test": "Unconfigured contact not a fake link",
+    "pass": true
+  },
+  {
+    "test": "375px en: no horizontal scroll",
+    "pass": true
+  },
+  {
+    "test": "375px ru: no horizontal scroll",
+    "pass": true
+  },
+  {
+    "test": "375px kk: no horizontal scroll",
+    "pass": true
+  },
+  {
+    "test": "375px mobile menu opens",
+    "pass": true
+  },
+  {
+    "test": "375px mobile menu closes on Escape",
+    "pass": true
+  },
+  {
+    "test": "320px en: no horizontal scroll",
+    "pass": true
+  },
+  {
+    "test": "320px ru: no horizontal scroll",
+    "pass": true
+  },
+  {
+    "test": "320px kk: no horizontal scroll",
+    "pass": true
+  },
+  {
+    "test": "320px mobile menu opens",
+    "pass": true
+  },
+  {
+    "test": "320px mobile menu closes on Escape",
+    "pass": true
+  },
+  {
+    "test": "768px en: no horizontal scroll",
+    "pass": true
+  },
+  {
+    "test": "768px ru: no horizontal scroll",
+    "pass": true
+  },
+  {
+    "test": "768px kk: no horizontal scroll",
+    "pass": true
+  },
+  {
+    "test": "768px mobile menu opens",
+    "pass": true
+  },
+  {
+    "test": "768px mobile menu closes on Escape",
+    "pass": true
+  },
+  {
+    "test": "No uncaught browser errors",
+    "pass": true
+  },
+  {
+    "test": "No failed resource responses",
+    "pass": true
+  }
+]
