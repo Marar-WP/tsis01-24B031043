@@ -1,0 +1,4 @@
+URL: https://marat-portfolio.42web.io/
+Commit: v1.0 (tag to be created)
+Test credentials: not required
+Known limitations: independent user testing and detailed hosted mobile/browser and reload checks not recorded.

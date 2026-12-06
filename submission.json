@@ -1,0 +1,19 @@
+{
+  "student_id": "24B031043",
+  "full_name": "Irgaleyev Marat",
+  "group": "Thu, 14 - 17",
+  "site_url": "https://marat-portfolio.42web.io/",
+  "repo_url": "https://github.com/Marar-WP/tsis01-24B031043",
+  "release_tag": "v1.0",
+  "vibe_platform": "ChatGPT",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Independent user testing and detailed hosted mobile/browser and reload checks not recorded."
+  ]
+}
