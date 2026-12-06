@@ -1,0 +1,3 @@
+# Agent instructions
+
+Scope: maintain original static personal portfolio; no authentication, database or unnecessary runtime packages. Use semantic HTML, CSS media queries, native controls and UTF-8. Keep profile and behavior separate. Update en, ru, kk dictionaries together and review metadata. Do not invent student details or project results. Never publish credentials or private documents. Commands: `node --check src/app.js`, `node --check src/profile.js`, `python -m http.server 8000 --directory src`. Acceptance criteria: eight required sections, three language test IDs, correct html lang, theme switch, named controls, no overflow at 375px, safe links, deployment on HTTPS. Run real tests and record results; do not claim unperformed manual or hosted checks.
